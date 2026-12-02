@@ -1,13 +1,20 @@
 # Hi there, I'm Darkshanu 👋
 
-## 👤 About Me
-AI Agent Developer | Building MCP Tools, RAG Systems & Autonomous On-Chain Intelligence 🤖🚀
+**AI Agent Developer** | Building MCP Tools, Local RAG Systems, Mobile Utilities & On-Chain Automation
 
-## 🚀 Active Focus & Projects
-- **[mcp-web3-agent-starter](https://github.com/Darkshanu/mcp-web3-agent-starter)**: Executable AI Agent & MCP tool handler for Web3 & on-chain workflows 🛠️
-- **[ai-rag-knowledge-assistant](https://github.com/Darkshanu/ai-rag-knowledge-assistant)**: Production-ready RAG AI assistant with local vector search & LLM orchestration 🧠📚
-- **[autonomous-crypto-alpha-bot](https://github.com/Darkshanu/autonomous-crypto-alpha-bot)**: Autonomous AI Agent for real-time crypto market sentiment & automated alerts 🚀📈
+---
 
-## 🛠️ Tech & Tools
-- Python, AI Agent Orchestration, Model Context Protocol (MCP)
-- Vector Databases, RAG Systems, Web3 & On-Chain Analytics
+### 🚀 Featured Projects
+
+- 📱 **[yt-shorts-clipper](https://github.com/Darkshanu/yt-shorts-clipper)** — Download YouTube videos & export `1080x1920` (`9:16`) Shorts with an easy **Android Termux Web App** + batch CLI (`Python`, `yt-dlp`, `FFmpeg`).
+- 🌐 **[decentralized-ai-inference-node](https://github.com/Darkshanu/decentralized-ai-inference-node)** — Automated light telemetry & node heartbeat runner querying live Injective Mainnet LCD state via GitHub Actions (`Python`, `GitHub Actions`).
+- 🧠 **[ai-rag-knowledge-assistant](https://github.com/Darkshanu/ai-rag-knowledge-assistant)** — Zero-dependency local TF-IDF RAG assistant with document chunking and optional Groq/OpenAI LLM synthesis (`Python`, `RAG`).
+- 🛠️ **[mcp-web3-agent-starter](https://github.com/Darkshanu/mcp-web3-agent-starter)** — JSON-RPC 2.0 Model Context Protocol (MCP) stdio server with live EVM balance and gas metrics (`Python`, `MCP`, `Web3`).
+- 📈 **[autonomous-crypto-alpha-bot](https://github.com/Darkshanu/autonomous-crypto-alpha-bot)** — Live CoinGecko market scanner with 24h momentum/liquidity alpha scoring and Telegram alerts (`Python`).
+
+---
+
+### 🛠️ Core Stack
+- **Languages & Runtime:** Python, TypeScript / Next.js, Bash
+- **AI & Agents:** Model Context Protocol (MCP), Retrieval-Augmented Generation (RAG), LLM Tooling
+- **Automation & Media:** GitHub Actions, FFmpeg, yt-dlp, JSON-RPC / Web3 APIs
