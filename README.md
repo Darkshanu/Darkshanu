@@ -6,6 +6,7 @@
 
 ### 🚀 Featured Projects
 
+- 🛡️ **[web3-agent-skills](https://github.com/Darkshanu/web3-agent-skills)** — Open-standard Agent Skills (`SKILL.md`) + zero-dependency MCP Server & CLI for multi-chain EVM & Injective audits, ERC-20 allowance checks, and proxy safety (`Python`, `MCP`, `Web3`).
 - 📱 **[yt-shorts-clipper](https://github.com/Darkshanu/yt-shorts-clipper)** — Download YouTube videos & export `1080x1920` (`9:16`) Shorts with an easy **Android Termux Web App** + batch CLI (`Python`, `yt-dlp`, `FFmpeg`).
 - 🌐 **[decentralized-ai-inference-node](https://github.com/Darkshanu/decentralized-ai-inference-node)** — Automated light telemetry & node heartbeat runner querying live Injective Mainnet LCD state via GitHub Actions (`Python`, `GitHub Actions`).
 - 🧠 **[ai-rag-knowledge-assistant](https://github.com/Darkshanu/ai-rag-knowledge-assistant)** — Zero-dependency local TF-IDF RAG assistant with document chunking and optional Groq/OpenAI LLM synthesis (`Python`, `RAG`).
